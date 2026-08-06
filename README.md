@@ -1,8 +1,8 @@
-# 🔥 Structure Fire Performance Predictor
+# 🔥 Structure Fire Performance Predictor: 
 
 Click below to see the interactive software:
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ali-namin/Composite-Floor-Fire-Predictor/main?urlpath=voila%2Frender%2Fapp.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/StoStruct/Fire_CompFlooringSystems_Paper/main?urlpath=voila%2Frender%2Fapp.ipynb)
 
 This repository contains the machine learning models and an interactive inference pipeline for predicting the fire performance and damage state of composite flooring systems. 
 
